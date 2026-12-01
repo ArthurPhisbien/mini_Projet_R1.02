@@ -31,51 +31,52 @@
     </section>
 
     <main>
-        <h1>Contacter le département Informatique — IUT de Toulouse</h1>
+        <h1>Contact - Département Informatique IUT de Toulouse</h1>
 
-        <!-- Bloc 1 : Titre et formulaire -->
-        <section class="bloc-haut" aria-labelledby="titre-formulaire">
-            <h2 id="titre-formulaire">Envoyer un message à l'équipe pédagogique</h2>
+        <!-- Bloc 1 : Formulaire de contact -->
+        <section class="bloc-formulaire">
+            <h2>Nous envoyer un message</h2>
 
             <form action="#" method="post">
                 <div class="colonne-gauche">
-                    <label for="prenom" class="sr-only">Prénom</label>
-                    <input type="text" id="prenom" name="prenom" placeholder="Prénom" required>
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Entrez votre prénom" required>
 
-                    <label for="nom" class="sr-only">Nom</label>
-                    <input type="text" id="nom" name="nom" placeholder="Nom" required>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
 
-                    <label for="email" class="sr-only">Adresse mail</label>
-                    <input type="email" id="email" name="email" placeholder="Adresse mail" required>
+                    <label for="email">Adresse mail :</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@mail.fr" required>
 
                     <button type="button">Envoyer</button>
                 </div>
 
                 <div class="colonne-droite">
-                    <label for="message" class="sr-only">Votre message</label>
-                    <textarea id="message" name="message" placeholder="Votre message concernant le BUT Informatique à Toulouse..." required></textarea>
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" placeholder="Écrivez votre message ici..." required></textarea>
                 </div>
             </form>
         </section>
 
-        <!-- Bloc 2 : Photo et renseignements -->
-        <section class="bloc-bas" aria-label="Localisation et coordonnées de l'IUT">
+        <!-- Bloc 2 : Informations et accès -->
+        <section class="bloc-infos">
             <div class="zone-photo">
-                <img src="Image/devanture_iut_rangueil.jpg" alt="Bâtiment du département Informatique de l'IUT Toulouse Rangueil">
+                <img src="Image/devanture_iut_rangueil.jpg" alt="Façade de l'IUT de Toulouse Rangueil">
             </div>
 
-            <div class="zone-infos">
+            <div class="zone-droite">
                 <div class="adresse">
-                    <h2>Renseignements et accès</h2>
-                    <address>
-                        <strong>IUT Paul Sabatier — Département Informatique</strong><br>
-                        133 B Avenue de Rangueil, BP 67701<br>
-                        31077 Toulouse Cedex 4 — Téléphone : 05 62 25 87 72
-                    </address>
+                    <h2>Adresse de l'IUT</h2>
+                    <p>
+                        <strong>IUT Paul Sabatier - Département Informatique</strong><br>
+                        133 B Avenue de Rangueil<br>
+                        31077 Toulouse Cedex 4<br>
+                        Téléphone : 05 62 25 87 72
+                    </p>
                 </div>
 
                 <div class="carte">
-                    <img src="Image/carte.jpg" alt="Plan d'accès et position géographique de l'IUT de Toulouse Rangueil">
+                    <img src="Image/carte.jpg" alt="Carte de localisation de l'IUT Toulouse Rangueil">
                 </div>
             </div>
         </section>
