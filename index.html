@@ -1,102 +1,236 @@
 <!DOCTYPE html>
-<html lang=fr>
+<html lang="fr">
 
-<!--===========================================HEADER============================================-->
-
-    <head>
-        <meta charset="utf-8">
-        <link rel="stylesheet" href="css/style.css">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Site BUT Informatique</title>
-    </head>
-    <body>
-        <section class="top-page">
-            <header>
-                <div class="top-bar">
-                    <div class="logo-gauche">
-                        <img src="Image/Logo_IUT_ACT_couleurs.png" alt="IUT Paul Sabatier - Université Toulouse III">
-                        <img src="Image/logo2.png" alt="Université Paul Sabatier">
-                        
-                    </div>
-                    <div class="logo-droite">
-                        <img src="Image/DL_02_BUT.png" alt="But Informatique">
-                    </div>
-                </div>
-                <nav class="nav">
-                    <ul>
-                        <li><a href="index.html">Accueil</a></li>
-                        <li><a href="presentation.html">Présentation du BUT</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                    
-                </nav>
-                
-            </header>
-        </section>
-
-    </body>
-    
-</html>
-<!--===========================================BODY============================================-->
-
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez le BUT Informatique de l'IUT de Toulouse : historique, compétences et vie étudiante.">
+    <title>Accueil - BUT Informatique IUT de Toulouse</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
 
 <body>
-  <main>
-    <strong><h1>IUT INFORMATIQUE PAUL SABATIER</h1></strong>
-    <p>Bienvenue sur le site de présentation de notre BUT Informatique</p>
-    <section>
 
-      <strong><h2>Historique du BUT</h2></strong>
-      <p>Le Bachelor Universitaire de Technologie (BUT) en Informatique est un diplôme de niveau licence, destiné à former des techniciens supérieurs capables d'intégrer les métiers de l'informatique.</p>
-      
-      <strong><h2>IUT Informatique de Rangueil</h2></strong>
-      <a href="https://www.iut-tlse3.fr/" target="_blank" rel="noopener noreferrer">
-        <img src="Image/devanture_iut_rangueil.jpg" alt="logo iut rangueil">
-      
-      </a>
-
-      <strong><h2>Historique de L'IUT</h2></strong>
-      <p>L'IUT de Toulouse Rangueil a été créé en 1968 et propose depuis plusieurs années le diplôme de niveau licence en Informatique.</p>
-    </section>
-  </main>
-
-
-<!--==========================================FOOTER==========================================-->
-<footer class="pied-de-page">
-  <div class="pied-de-page-colonnes">
-    <nav aria-labelledby="titre-plan">
-      <h2 id="titre-plan">Plan du site</h2>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="presentation.html">Présentation du BUT</a>
-          <ul>
-            <li><a href="competences.html">Compétences</a></li>
-          </ul>
-        </li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-
-    <section>
-      <h2>RGPD</h2>
-      <a href="https://www.cnil.fr/">Site de la CNIL ↗</a>
+    <!--========================================== HEADER ==========================================-->
+    <section class="top-page">
+        <header>
+            <div class="top-bar">
+                <div class="logo-gauche">
+                    <img src="Image/Logo_IUT_ACT_couleurs.png" alt="IUT Paul Sabatier - Université Toulouse III">
+                    <img src="Image/logo2.png" alt="Université Paul Sabatier">
+                </div>
+                <div class="logo-droite">
+                    <img src="Image/DL_02_BUT.png" alt="BUT Informatique">
+                </div>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="presentation.html">Présentation du BUT</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
     </section>
 
-    <section>
-      <h2>Équipe C9</h2>
-      <ul>
-        <li>Arthur Phisbien</li>
-        <li>Ethan Hosti</li>
-        <li>Louisa Houguel</li>
-        <li>Seifiddine Ben Jemia</li>
-      </ul>
-    </section>
-  </div>
+    <!--=========================================== BODY ===========================================-->
+    <main>
 
-  <div class="pied-de-page-signature">
-    <p>IUT de Toulouse · Rangueil</p>
-    <strong>BUT Informatique</strong>
-  </div>
-</footer>
+        <p class="surtitre">IUT de Toulouse · Rangueil</p>
+        <h1>Le BUT Informatique à l'IUT de Toulouse</h1>
+
+        <!-- ===== Article 1 : Historique du BUT ===== -->
+        <article class="carte bloc-image-texte">
+            <figure class="photo">
+                <!-- Panneau de photos posées en vrac -->
+                <div class="panneau">
+                    <img src="Image/repasWEI.jpg" alt="Étudiants en BUT Informatique réunis autour d'un repas pendant le week-end d'intégration">
+                    <img src="Image/Rando.jpg" alt="Étudiants en Randonné dans les pyrénées pendant les blocus">
+                    <img src="Image/maxBLOCUS.jpg" alt="Etudiant devant les blocus de l'IUT de Toulouse">
+                    <img src="Image/elTioMOJITO.jpg" alt="Etudiant en soirée au TIO MOJITO">
+                </div>
+                <figcaption>La vie en BUT Informatique · Week-end d'intégration</figcaption>
+            </figure>
+            <div class="texte">
+                <p class="surtitre">01 · Le diplôme</p>
+                <h2>Historique du BUT</h2>
+                <p>
+                    Le BUT (Bachelor Universitaire de Technologie) est un diplôme national
+                    créé en 2021. Il remplace le DUT, qui existait depuis 1966.
+                </p>
+                <p>
+                    Le BUT se prépare en 3 ans après le bac et donne le grade de licence.
+                    La formation mélange cours, travaux pratiques, projets (SAÉ) et stage
+                    en entreprise. Il est possible de le faire en alternance.
+                </p>
+                <p>
+                    Source :
+                    <a href="https://fr.wikipedia.org/wiki/Bachelor_universitaire_de_technologie">page Wikipédia du BUT</a>
+                </p>
+            </div>
+        </article>
+
+        <hr class="decorateur">
+
+        <!-- ===== Article 2 : IUT Informatique Toulouse Rangueil ===== -->
+        <article class="carte">
+            <p class="surtitre">02 · L'établissement</p>
+            <h2>IUT Informatique Toulouse Rangueil</h2>
+            <div class="bloc-image-texte">
+                <figure class="photo">
+                    <a href="https://iut.univ-tlse3.fr/" class="zoom">
+                        <img src="Image/devanture_iut_rangueil.jpg" alt="Bâtiment de l'IUT de Toulouse à Rangueil">
+                    </a>
+                    <figcaption>Le bâtiment du département informatique · Rangueil</figcaption>
+                </figure>
+                <div class="texte">
+                    <p>
+                        L'IUT de Toulouse fait partie de l'Université Paul Sabatier.
+                        Le département informatique se trouve sur le campus de Rangueil,
+                        au sud de Toulouse. Il forme depuis de nombreuses années des
+                        développeurs et des techniciens en informatique.
+                    </p>
+                </div>
+            </div>
+            <h3>Contacts</h3>
+            <ul>
+                <li>Adresse : 115 route de Narbonne, 31400 Toulouse</li>
+                <li>Téléphone : (à compléter avec la source)</li>
+                <li>Site : <a href="https://iut.univ-tlse3.fr/">iut.univ-tlse3.fr</a></li>
+            </ul>
+            <p>Source : <a href="https://iut.univ-tlse3.fr/">site de l'IUT de Toulouse</a></p>
+        </article>
+
+        <hr class="decorateur">
+
+        <!-- ===== Article 3 : Liste des compétences ===== -->
+        <article class="carte">
+            <p class="surtitre">03 · La formation</p>
+            <h2>Les compétences du BUT Informatique</h2>
+            <div class="liste-competences">
+
+                <section class="competence">
+                    <h3>Réaliser</h3>
+                    <img src="Image/realiser.png" alt="Icône de la compétence Réaliser">
+                    <ul>
+                        <li>Développer une application simple</li>
+                        <li>Tester son code</li>
+                    </ul>
+                </section>
+
+                <section class="competence">
+                    <h3>Optimiser</h3>
+                    <img src="Image/optimiser.png" alt="Icône de la compétence Optimiser">
+                    <ul>
+                        <li>Choisir un bon algorithme</li>
+                        <li>Utiliser les mathématiques</li>
+                    </ul>
+                </section>
+
+                <section class="competence">
+                    <h3>Administrer</h3>
+                    <img src="Image/administrer.png" alt="Icône de la compétence Administrer">
+                    <ul>
+                        <li>Installer un poste de travail</li>
+                        <li>Comprendre un réseau</li>
+                    </ul>
+                </section>
+
+                <section class="competence">
+                    <h3>Gérer</h3>
+                    <img src="Image/gerer.png" alt="Icône de la compétence Gérer">
+                    <ul>
+                        <li>Concevoir une base de données</li>
+                        <li>Écrire des requêtes SQL</li>
+                    </ul>
+                </section>
+
+                <section class="competence">
+                    <h3>Conduire</h3>
+                    <img src="Image/conduire.png" alt="Icône de la compétence Conduire">
+                    <ul>
+                        <li>Comprendre les besoins du client</li>
+                        <li>Organiser un projet</li>
+                    </ul>
+                </section>
+
+                <section class="competence">
+                    <h3>Collaborer</h3>
+                    <img src="Image/collaborer.png" alt="Icône de la compétence Collaborer">
+                    <ul>
+                        <li>Travailler en équipe</li>
+                        <li>Communiquer à l'écrit et à l'oral</li>
+                    </ul>
+                </section>
+
+            </div>
+        </article>
+
+        <hr class="decorateur">
+
+        <!-- ===== Article 4 : Vie étudiante ===== -->
+        <article class="carte bloc-image-texte">
+            <div class="texte">
+                <p class="surtitre">04 · Le campus</p>
+                <h2>Vie étudiante</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus.
+                    Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor.
+                </p>
+                <p>
+                    Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue,
+                    euismod non, mi. Proin porttitor, orci nec nonummy molestie.
+                </p>
+            </div>
+            <figure class="photo">
+                <a href="https://www.crous-toulouse.fr/" class="zoom">
+                    <img src="Image/RUThéorem.jpg" alt="Restaurant universitaire du CROUS">
+                </a>
+                <figcaption>La restauration avec le CROUS ↗</figcaption>
+            </figure>
+        </article>
+
+    </main>
+
+    <!--========================================== FOOTER ==========================================-->
+    <footer class="pied-de-page">
+        <div class="pied-de-page-colonnes">
+            <nav aria-labelledby="titre-plan">
+                <h2 id="titre-plan">Plan du site</h2>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li>
+                        <a href="presentation.html">Présentation du BUT</a>
+                        <ul>
+                            <li><a href="competences.html">Compétences</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <section>
+                <h2>RGPD</h2>
+                <a href="https://www.cnil.fr/">Site de la CNIL ↗</a>
+            </section>
+
+            <section>
+                <h2>Équipe C9</h2>
+                <ul>
+                    <li>Arthur Phisbien</li>
+                    <li>Ethan Hosti</li>
+                    <li>Louisa Houguel</li>
+                    <li>Seifiddine Ben Jemia</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="pied-de-page-signature">
+            <p>IUT de Toulouse · Rangueil</p>
+            <strong>BUT Informatique</strong>
+        </div>
+    </footer>
+
 </body>
+
 </html>
