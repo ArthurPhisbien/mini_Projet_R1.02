@@ -454,7 +454,7 @@ border-radius: 10px;
 .partie-note-BUT{
 padding: 30px;
 border-radius: 10px;
-background-color: #fffcf7 ;
+background-color: #f5f3f1;
 }
 
 .explication{
@@ -509,39 +509,87 @@ p{
 }
 
 @media (max-width: 850px){ /* lorsque l'appareil fait moin de 850px de large ce sont ces parametre qui s'applique*/
-  .box{
-    margin: 15px;
-  }
-  
-  .contenu {
-    flex-direction: column; /* le contenue s'affiche empiler en colonne*/
-    gap: 20px;
-  }
-  .texte,.tableau{
+
+html, body {
+    overflow-x: hidden;
     width: 100%;
-    min-width: 0px;
-    flex: none;
-    box-sizing: border-box;
   }
 
-  .tableau{
+  /*Header mobile propre */
+  header img {
+    height: 28px;
+  }
+
+  .nav ul {
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 6px;
+  }
+
+  .nav a {
+    font-size: 13px;
+    white-space: nowrap;
+    padding: 10px;
+
+  }
+
+  /*La page prend la largeur du téléphone*/
+  main.partie-note-BUT {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 15px 10px;
+  }
+
+  .titre h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .Note {
+    width: 100%;
+    margin: 0;
+    padding: 15px 12px;
+  }
+
+  /* Empile le texte et le tableau sur toute la largeur */
+  .contenu {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .texte,
+  .tableau {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    flex: none;
+  }
+
+  .texte ul {
+    padding-left: 20px;
+  }
+
+  .tableau {
     max-height: 400px;
     overflow-y: auto;
     overflow-x: auto;
   }
 
-  .tableau table{
+  .tableau table {
     position: static;
     width: 100%;
   }
 
-  .texte ul{
-    padding-left: 20px; 
+  td, th {
+    font-size: 15px;
+    padding: 8px 6px;
   }
 }
 
-.nav{
-  padding: 10px; /*adapte le header */
-}
+
+
 
 
