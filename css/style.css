@@ -2,6 +2,9 @@
 
 * {
     box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    margin: 0px;
+    padding: 0px;
 }
 
 header{
@@ -37,8 +40,8 @@ header img{
 
 .nav{
   width: 100%;
-  padding: 4px;
-  background-color: grey;
+  background-color: #003049;
+  padding: 0;
   
   
 }
@@ -57,7 +60,7 @@ header img{
 
 .nav a {
   text-decoration: none;
-  color: #333;
+  color: #ffffff;
   font-weight: bold;
   width: 100%;
   display: block;
@@ -68,7 +71,7 @@ header img{
 .nav a:hover {
   background-color: #f0f0f0;
   color: #000;
-  border-color: #912D1A;
+  border-color: #B80C09;
 }
 
 /*====================================FOOTER================================*/
@@ -144,3 +147,449 @@ header img{
   line-height: 1;
   letter-spacing: -0.055em;
 }
+/*====================================Accueil================================*/
+/* ===== Page d'accueil ===== */
+/* Même style que le footer : fond crème, rouge foncé, petits titres en majuscules espacées */
+
+body {
+    margin: 0;
+    background-color: #f5f3f1;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    line-height: 1.6;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* ----- Petits titres rouges en majuscules (comme "PLAN DU SITE") ----- */
+.surtitre {
+    margin: 0 0 5px 0;
+    color: #a6192e;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ----- Grand titre (comme "BUT Informatique" du footer) ----- */
+main h1 {
+    margin: 0 0 40px 0;
+    color: #ff0000;
+    font-size: 3.5em;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+main h2 {
+    margin: 0 0 15px 0;
+    color: #222222;
+    font-size: 1.8em;
+    letter-spacing: -1px;
+}
+
+main h3 {
+    color: #a6192e;
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ----- Liens ----- */
+main a {
+    color: #222222;
+    text-decoration: underline;
+    text-decoration-color: #a6192e;
+}
+
+main a:hover {
+    color: #a6192e;
+}
+
+/* ----- Articles : simples, séparés par des filets ----- */
+.carte {
+    padding: 30px 0;
+}
+
+/* ----- Image à côté du texte ----- */
+.bloc-image-texte {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.texte {
+    flex: 1;
+}
+
+/* ----- Photos : cadre fixe, ombre rouge décalée et légende ----- */
+.photo {
+    margin: 0;
+    width: 40%;
+}
+
+.photo img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover; /* l'image remplit le cadre sans être déformée */
+    display: block;
+}
+
+/* Le bloc rouge décalé derrière la photo */
+.photo > img,
+.photo .zoom {
+    box-shadow: 12px 12px 0 #a6192e;
+}
+
+/* ----- Panneau de photos ----- */
+.panneau {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px;
+}
+
+.panneau img {
+    position: relative;
+    width: 48%;
+    height: 150px;
+    margin: -8px;                      /* les photos se chevauchent un peu */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+
+/* Chaque photo est un peu penchée */
+.panneau img:nth-child(1) {
+    transform: rotate(-6deg);
+}
+
+.panneau img:nth-child(2) {
+    transform: rotate(5deg);
+}
+
+.panneau img:nth-child(3) {
+    transform: rotate(3deg);
+}
+
+.panneau img:nth-child(4) {
+    transform: rotate(-4deg);
+}
+
+/* Au survol, la photo se redresse et passe devant */
+.panneau img:hover {
+    z-index: 1;
+    transform: rotate(0deg) scale(1.15);
+}
+
+/* Légende sous la photo */
+.photo figcaption {
+    margin-top: 22px;
+    color: #666666;
+    font-size: 0.85em;
+}
+
+/* ----- Effet zoom au survol ----- */
+.zoom {
+    display: block;
+    overflow: hidden;
+}
+
+.zoom img {
+    transition: transform 0.4s;
+}
+
+.zoom img:hover {
+    transform: scale(1.1);
+}
+
+.carte ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.carte li {
+    padding-left: 12px;
+    margin-bottom: 6px;
+    border-left: 1px solid #a6192e;
+}
+
+.decorateur {
+    border: none;
+    height: 2px;
+    margin: 20px 0;
+    background-color: #a6192e;
+}
+
+/* ----- Blocs de compétences ----- */
+.liste-competences {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.competence {
+    width: 31%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-top: 3px solid #a6192e;
+    transition: border-color 0.3s;
+}
+
+.competence:hover {
+    border-color: #a6192e;
+}
+
+.competence h3 {
+    margin: 0 0 10px 0;
+}
+
+.competence img {
+    width: 60px;
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 900px) {
+    .competence {
+        width: 47%;
+    }
+}
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: 2.2em;
+    }
+
+    .bloc-image-texte {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .photo {
+        width: 100%;
+    }
+
+    .zoom img {
+        height: 220px;
+    }
+
+    .competence {
+        width: 100%;
+    }
+}
+/*====================================Presentation================================*/
+
+.contenu{
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  align-items: stretch;
+  padding: 10px;
+  border-radius: 10px;  /*permet d'arrondir les coins des boxs */
+}
+
+.texte{
+flex: 1;
+font-size: clamp(14px, 1.5vw, 20px);;
+min-width: 280px;
+}
+
+.tableau{
+flex: 2;
+position: relative;
+overflow-y: auto;
+border: 2px solid #660000;
+border-radius: 10px;
+}
+
+table{
+width: 100%;
+border-collapse: separate;
+border-spacing: 0;
+}
+
+/*En tete du tableau*/
+th{
+  position: sticky;         /* Bloque l'en-tête en haut du conteneur .tableau */
+  top: 0;                    /* Colle tout en haut à 0px */
+  z-index: 2;                /* Passe au-dessus du texte des lignes qui défilent */
+  background-color: #660000;
+  color: #ffffff;
+}
+
+/*Case du tableau*/
+td {
+  background-color: #f3f3f1;
+}
+
+/*Paramétre relatif a l'entête et au case du tableau*/
+td, th {
+  border-bottom: 1px solid #660000;
+  border-right: 1px solid #660000;
+  font-size: 22px; 
+  padding: 8px;
+}
+/*Paramétre du titre de la page*/
+.titre{
+color: #003049;
+display: flex;
+justify-content: left;
+border-radius: 10px;
+}
+
+.intro {
+  margin-bottom: 20px; 
+  margin-top: 20px;
+  font-size: 25px;
+  color: #2b211e;
+  border-radius: 10px;
+}
+
+.partie-note-BUT{
+padding: 30px;
+border-radius: 10px;
+background-color: #f5f3f1;
+}
+
+.explication{
+  margin: 5px;
+  justify-content: center;
+}
+
+.explication li{
+  margin-bottom: 20px;
+  
+}
+
+strong{
+  color: red;
+}
+
+.tableau table {
+  position: absolute;       
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.separateur{
+  border: none;
+  border-top: dashed
+}
+
+.Note{
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-top: 10px;
+  padding: 10px;
+  box-shadow:0 6px 20px grey;
+  margin: 50px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+p{
+  font-size: 20px;
+}
+
+@media (max-width: 850px){ /* lorsque l'appareil fait moin de 850px de large ce sont ces parametre qui s'applique*/
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  /*Header mobile propre */
+  header img {
+    height: 28px;
+  }
+
+  .nav ul {
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 6px;
+  }
+
+  .nav a {
+    font-size: 13px;
+    white-space: nowrap;
+    padding: 10px;
+
+  }
+
+  /*La page prend la largeur du téléphone*/
+  main.partie-note-BUT {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 15px 10px;
+  }
+
+  .titre h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .Note {
+    width: 100%;
+    margin: 0;
+    padding: 15px 12px;
+  }
+
+  /* Empile le texte et le tableau sur toute la largeur */
+  .contenu {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .texte,
+  .tableau {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    flex: none;
+  }
+
+  .texte ul {
+    padding-left: 20px;
+  }
+
+  .tableau {
+    max-height: 400px;
+    overflow-y: auto;
+    overflow-x: auto;
+  }
+
+  .tableau table {
+    position: static;
+    width: 100%;
+  }
+
+  td, th {
+    font-size: 15px;
+    padding: 8px 6px;
+  }
+}
+
+
+
+
+
