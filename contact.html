@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <meta name="description" content="Contactez le département Informatique de l'IUT Paul Sabatier de Toulouse Rangueil pour toute question sur le BUT Informatique.">
+    <title>Contact - BUT Informatique IUT Toulouse</title>
     <link rel="stylesheet" href="css/style_contact.css">
 </head>
 <body>
@@ -30,72 +31,88 @@
     </section>
 
     <main>
-        <!-- Bloc 1 : Titre et formulaire -->
-        <section class="bloc-haut">
-            <h1></h1>
+        <h1>Contact - Département Informatique IUT de Toulouse</h1>
+
+        <!-- Bloc 1 : Formulaire de contact -->
+        <section class="bloc-formulaire">
+            <h2>Nous envoyer un message</h2>
 
             <form action="#" method="post">
-                <div class="colonne-gauche">
-                    <input type="text" name="prenom">
-                    <input type="text" name="nom">
-                    <input type="email" name="email">
-                    <button type="button"></button>
+                <div class="colonne">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Entrez votre prénom" required>
+
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+
+                    <label for="email">Adresse mail :</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@mail.fr" required>
+
+                    <button type="button">Envoyer</button>
                 </div>
 
-                <div class="colonne-droite">
-                    <textarea name="message"></textarea>
+                <div class="colonne large">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" placeholder="Écrivez votre message ici..." required></textarea>
                 </div>
             </form>
         </section>
 
-        <!-- Bloc 2 : Photo et renseignements -->
-        <section class="bloc-bas">
-            <div class="zone-photo">
-                <img src="img/devanture_iut_rangueil.jpg" alt="Photo de l'IUT">
+        <!-- Bloc 2 : Informations et accès -->
+        <section class="bloc bloc-infos">
+            <div class="visuel">
+                <img src="Image/devanture_iut_rangueil.jpg" alt="Façade de l'IUT de Toulouse Rangueil">
             </div>
 
-            <div class="zone-infos">
+            <div class="colonne large">
                 <div class="adresse">
-                    <p></p>
+                    <h2>Adresse de l'IUT</h2>
+                    <p>
+                        <strong>IUT Paul Sabatier - Département Informatique</strong><br>
+                        133 B Avenue de Rangueil<br>
+                        31077 Toulouse Cedex 4<br>
+                        Téléphone : 05 62 25 87 72
+                    </p>
                 </div>
 
-                <div class="carte">
-                    <img src="img/carte.jpg" alt="Carte de l'IUT">
+                <div class="visuel">
+                    <img src="Image/carte.jpg" alt="Carte de localisation de l'IUT Toulouse Rangueil">
                 </div>
             </div>
         </section>
     </main>
 
     <footer class="pied-de-page">
-        <link rel="stylesheet" href="css/style_contact.css">
-        <nav aria-label="Plan du site">
-            <h2>Plan du site</h2>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li>
-                    <a href="presentation.html">Présentation du BUT Informatique</a>
-                    <ul>
-                        <li><a href="competences.html">Compétences</a></li>
-                    </ul>
-                </li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="pied-de-page-colonnes">
+            <nav aria-label="Plan du site">
+                <h2>Plan du site</h2>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li>
+                        <a href="presentation.html">Présentation du BUT Informatique</a>
+                        <ul>
+                            <li><a href="competences.html">Compétences</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
 
-        <section>
-            <h2>RGPD</h2>
-            <p><a href="https://www.cnil.fr/">Consulter le site de la CNIL</a></p>
-        </section>
+            <section>
+                <h2>RGPD</h2>
+                <p><a href="https://www.cnil.fr/">Consulter le site de la CNIL</a></p>
+            </section>
 
-        <section>
-            <h2>Équipe C9</h2>
-            <ul class="pied-de-page-equipe">
-                <li>Arthur Phisbien</li>
-                <li>Ethan Hosti</li>
-                <li>Louisa Houguel</li>
-                <li>Seifiddine Ben Jemia</li>
-            </ul>
-        </section>
+            <section>
+                <h2>Équipe C9</h2>
+                <ul class="pied-de-page-equipe">
+                    <li>Arthur Phisbien</li>
+                    <li>Ethan Hosti</li>
+                    <li>Louisa Houguel</li>
+                    <li>Seifiddine Ben Jemia</li>
+                </ul>
+            </section>
+        </div>
     </footer>
 
 </body>
