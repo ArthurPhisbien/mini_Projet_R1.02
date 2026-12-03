@@ -1,4 +1,6 @@
-Voici notre Mini projet,
+Voici notre Mini projet :
+
+Site internet représentant le site de l'IUT Paul Sabatier avec les information primaire et demandé dans l'exercice
 
 Répartition des taches : 
 | Prénom / Nom | Tâches | Etape finit |
